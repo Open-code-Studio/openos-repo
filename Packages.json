@@ -1,0 +1,43 @@
+{
+  "origin": "openos-community",
+  "label": "OpenOS Community Repository",
+  "description": "OpenOS 官方社区包仓库",
+  "components": [
+    "main"
+  ],
+  "architectures": [
+    "amd64"
+  ],
+  "packages": [
+    {
+      "name": "hello-openos",
+      "version": "0.1.0",
+      "description": "hello-openos - OpenOS Desktop Application",
+      "section": "utils",
+      "maintainer": "OpenOS <packages@openos.org>",
+      "license": "GPL-3.0-only",
+      "architecture": "amd64",
+      "package_size": 1445,
+      "installed_size": 1024,
+      "filename": "hello-openos_0.1.0_amd64.opt",
+      "sha256": "8ca2d3d1769a0165998d2f15387bc1e4031166a80ff7370849aaba1b6e683c34",
+      "depends": [],
+      "provides": [],
+      "priority": "optional",
+      "tags": [
+        "demo"
+      ],
+      "origin": "openos-community",
+      "homepage": "https://cangcang.github.io/openos-repo",
+      "app_type": "gui",
+      "runtime": "native",
+      "categories": [
+        "Utility"
+      ],
+      "permissions": [],
+      "chromium_features": []
+    }
+  ],
+  "index_sha256": "b46adaffe25cfd13498ea664c1ca7fa6ac929e1d1fec1a77831a18627856cfae",
+  "generated_at": "2026-07-03T12:00:00Z"
+}
